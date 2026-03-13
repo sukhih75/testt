@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class DemoApplication {
 
 	int z = 1;
+	int m = 0;
 	public static void main(String[] args) {
 		SpringApplication.run(DemoApplication.class, args);
 	}
